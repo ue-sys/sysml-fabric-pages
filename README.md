@@ -10,7 +10,7 @@ README or any documentation that takes an image link.
 **For public repositories.** In a private or internal repository the action
 stops with an error before it builds anything.
 
-Write the model with [SysML Fabric](https://marketplace.visualstudio.com/items?itemName=ue-sys.sysml-fabric)
+Write the model with [SysML Fabric](https://marketplace.visualstudio.com/items?itemName=unifiedengineeringsystems.sysml-fabric)
 (VS Code, free) or the SysML Fabric web app; the layout you drag into place is
 saved beside it in `.fabric` files, and this action draws exactly that.
 
